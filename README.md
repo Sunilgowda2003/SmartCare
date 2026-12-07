@@ -63,7 +63,7 @@ The dashboard provides a centralized overview of hospital activities, including 
   </tr>
   <tr>
     <td><img src="Screenshots/dashboard.png" alt="SmartCare Light Mode Dashboard" width="100%"></td>
-    <td><img src="Screenshots/ dark dashboard.png" alt="SmartCare Dark Mode Dashboard" width="100%"></td>
+    <td><img src="Screenshots/dark dashboard.png" alt="SmartCare Dark Mode Dashboard" width="100%"></td>
   </tr>
 </table>
 
@@ -72,7 +72,7 @@ The dashboard provides a centralized overview of hospital activities, including 
 Experience SmartCare with its elegant dark theme, featuring a modern dashboard, interactive charts, and visually balanced dark UI components.
 
 <p align="center">
-  <img src="Screenshots/dashboard-dark.png" alt="SmartCare Dark Mode Dashboard" width="100%">
+  <img src="Screenshots/dark dashboard.png" alt="SmartCare Dark Mode Dashboard" width="100%">
 </p>
 
 ### 🧑‍🤝‍🧑 Patient Management
