@@ -1,0 +1,500 @@
+
+
+/* -------------------- LARGE DESKTOP -------------------- */
+
+@media (min-width: 1600px) {
+    .main-content {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .stats-grid {
+        gap: 22px;
+    }
+
+    .stat-card {
+        padding: 25px;
+    }
+
+    .chart-container {
+        height: 300px;
+    }
+}
+
+/* -------------------- LAPTOP -------------------- */
+
+@media (max-width: 1200px) {
+    :root {
+        --sidebar-width: 235px;
+    }
+
+    .main-content {
+        padding-left: 23px;
+        padding-right: 23px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1.2fr 1fr;
+    }
+
+    .stat-card h2 {
+        font-size: 26px;
+    }
+}
+
+/* -------------------- TABLET -------------------- */
+
+@media (max-width: 992px) {
+    :root {
+        --sidebar-width: 255px;
+    }
+
+    .sidebar {
+        transform: translateX(-100%);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 22px 30px;
+    }
+
+    .menu-toggle {
+        display: inline-grid !important;
+    }
+
+    .sidebar-close {
+        display: inline-grid !important;
+    }
+
+    .dashboard-grid,
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-navigation {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .settings-tab {
+        width: auto;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+}
+
+/* -------------------- SMALL TABLET -------------------- */
+
+@media (max-width: 768px) {
+    .main-content {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+    .topbar {
+        min-height: 70px;
+        margin-bottom: 23px;
+    }
+
+    .topbar-profile .profile-info {
+        display: none;
+    }
+
+    .current-date {
+        display: none;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+
+    .page-heading .btn {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .stat-card h2 {
+        font-size: 24px;
+    }
+
+    .stat-icon {
+        width: 37px;
+        height: 37px;
+        font-size: 15px;
+    }
+
+    .chart-card,
+    .content-card {
+        padding: 17px;
+    }
+
+    .chart-container {
+        height: 230px;
+    }
+
+    .table-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .toolbar-actions {
+        width: 100%;
+    }
+
+    .search-box {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .select-control {
+        flex: 1;
+        min-width: 100px;
+    }
+
+    .table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .modal {
+        max-width: 540px;
+    }
+
+    .mini-stats-grid {
+        gap: 8px;
+    }
+
+    .mini-stat {
+        padding: 12px;
+    }
+
+    .mini-stat h3 {
+        font-size: 19px;
+    }
+}
+
+/* -------------------- MOBILE -------------------- */
+
+@media (max-width: 576px) {
+    .main-content {
+        padding: 0 13px 25px;
+    }
+
+    .topbar {
+        min-height: 65px;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .topbar-left,
+    .topbar-right {
+        gap: 8px;
+    }
+
+    .breadcrumb {
+        font-size: 11px;
+    }
+
+    .topbar-icon,
+    .icon-button {
+        width: 35px;
+        height: 35px;
+    }
+
+    .topbar-profile img {
+        width: 33px;
+        height: 33px;
+    }
+
+    .page-heading h1 {
+        font-size: 21px;
+    }
+
+    .page-heading p {
+        font-size: 11px;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 13px;
+        border-radius: 12px;
+    }
+
+    .stat-card h3 {
+        font-size: 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+        margin-top: 8px;
+    }
+
+    .stat-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+        font-size: 13px;
+    }
+
+    .stat-trend {
+        font-size: 9px;
+    }
+
+    .dashboard-grid,
+    .analytics-grid {
+        gap: 13px;
+        margin-bottom: 13px;
+    }
+
+    .chart-card,
+    .content-card {
+        padding: 14px;
+        border-radius: 13px;
+    }
+
+    .card-header {
+        align-items: flex-start;
+        margin-bottom: 13px;
+    }
+
+    .card-header h3 {
+        font-size: 12px;
+    }
+
+    .chart-container {
+        height: 200px;
+    }
+
+    .table-toolbar {
+        padding: 13px;
+    }
+
+    .toolbar-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .search-box {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .select-control {
+        width: 100%;
+    }
+
+    .table-wrapper table {
+        min-width: 650px;
+    }
+
+    th {
+        padding: 12px;
+        font-size: 9px;
+    }
+
+    td {
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    .table-footer {
+        padding: 12px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+    }
+
+    .mini-stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mini-stat:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .settings-content {
+        padding: 13px;
+    }
+
+    .settings-panel {
+        padding: 14px;
+    }
+
+    .settings-navigation {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    .settings-tab {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .settings-row {
+        gap: 10px;
+    }
+
+    .modal-overlay {
+        padding: 10px;
+    }
+
+    .modal {
+        max-height: 94vh;
+        border-radius: 13px;
+    }
+
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .modal-header h2 {
+        font-size: 15px;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+
+    .form-actions .btn {
+        flex: 1;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toast-container {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+    }
+
+    .toast {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+/* -------------------- EXTRA SMALL MOBILE -------------------- */
+
+@media (max-width: 380px) {
+    .main-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .stats-grid {
+        gap: 7px;
+    }
+
+    .stat-card {
+        padding: 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 19px;
+    }
+
+    .stat-card h3 {
+        font-size: 9px;
+    }
+
+    .stat-icon {
+        width: 29px;
+        height: 29px;
+        font-size: 12px;
+    }
+
+    .topbar-right {
+        gap: 5px;
+    }
+
+    .topbar-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .page-heading h1 {
+        font-size: 19px;
+    }
+
+    .btn {
+        padding: 0 11px;
+        font-size: 11px;
+    }
+}
+
+/* -------------------- MOBILE SIDEBAR OVERLAY -------------------- */
+
+.sidebar-backdrop {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .sidebar-backdrop.active {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        background: rgba(8, 17, 33, 0.5);
+        backdrop-filter: blur(2px);
+    }
+}
+
+/* -------------------- HIDE MOBILE CONTROLS ON DESKTOP -------------------- */
+
+@media (min-width: 993px) {
+    .menu-toggle,
+    .sidebar-close {
+        display: none !important;
+    }
+}
